@@ -1,0 +1,23 @@
+# Semua file dalam folder model kecuali README.md
+models/*
+!models/README.md
+
+# Semua file dalam folder output/benchmarks dan output/screenshots kecuali .gitkeep
+output/screenshots/*
+output/benchmarks/*
+!output/screenshots/.gitkeep
+
+# Lingkungan virtual
+.venv/
+venv/
+env/
+
+# Artefak Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Artefak lainnya
+.claude/
+.vscode/
