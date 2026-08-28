@@ -21,3 +21,7 @@ __pycache__/
 # Artefak lainnya
 .claude/
 .vscode/
+
+# File yang dihasilkan oleh Graphify
+graphify-out/
+CLAUDE.md
